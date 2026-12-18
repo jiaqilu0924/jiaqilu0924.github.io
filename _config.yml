@@ -11,7 +11,7 @@ locale                   : "en-US"
 site_theme               : "default"
 title                    : "Jiaqi Lu"
 title_separator          : "-"
-name                     : &name "Jiaqi Lu's Personal Page"
+name                     : &name "Jiaqi Lu's Personal Website"
 description              : &description "personal description"
 url                      : "https://jiaqilu0924.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Jiaqi Lu"
   pronouns         : #
-  bio              : "Ph.D. Candidate at Harvard University"
+  bio              : "Student at Harvard University"
   location         : "Cambridge, MA 02138"
   employer         : #
   uri              : # URL
